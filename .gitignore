@@ -1,0 +1,11 @@
+.env
+venv/
+__pycache__/
+*.pyc
+data/original_pdfs/
+.streamlit/secrets.toml
+evaluation/query_log.csv
+.DS_Store
+Thumbs.db
+*.log
+.pytest_cache/

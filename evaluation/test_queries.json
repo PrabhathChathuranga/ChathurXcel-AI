@@ -1,0 +1,182 @@
+[
+  {
+    "id": "OL_SYS_01",
+    "category": "Information Systems (Grade 10)",
+    "expected_in_syllabus": true,
+    "question": "දත්ත (Data) සහ තොරතුරු (Information) අතර ඇති ප්‍රධාන වෙනස කුමක්ද?"
+  },
+  {
+    "id": "OL_SYS_02",
+    "category": "Information Systems (Grade 10)",
+    "expected_in_syllabus": true,
+    "question": "තොරතුරක තිබිය යුතු ප්‍රධාන ලක්ෂණ (Characteristics of Good Information) හතරක් සඳහන් කරන්න."
+  },
+  {
+    "id": "OL_SYS_03",
+    "category": "Information Systems (Grade 10)",
+    "expected_in_syllabus": true,
+    "question": "පරිගණක පද්ධතියක මූලික සංරචක (Hardware, Software, Firmware, Liveware) කෙටියෙන් හඳුන්වන්න."
+  },
+  {
+    "id": "OL_NUM_04",
+    "category": "Number Systems (Grade 10)",
+    "expected_in_syllabus": true,
+    "question": "ද්විමය සංඛ්‍යා පද්ධතිය (Binary) සහ අෂ්ටමය සංඛ්‍යා පද්ධතිය (Octal) අතර ඇති පදනම් (Base/Radix) මොනවාද?"
+  },
+  {
+    "id": "OL_NUM_05",
+    "category": "Number Systems (Grade 10)",
+    "expected_in_syllabus": true,
+    "question": "ෂඩ්දශම සංඛ්‍යා පද්ධතියේ (Hexadecimal) 10 සිට 15 දක්වා සංඛ්‍යා නිරූපණය කරන අක්ෂර මොනවාද?"
+  },
+  {
+    "id": "OL_NUM_06",
+    "category": "Number Systems (Grade 10)",
+    "expected_in_syllabus": true,
+    "question": "BCD (Binary Coded Decimal) කේතය යනු කුමක්ද? එහි එක් දශම ඉලක්කමක් බිට් කීයකින් නිරූපණය කරයිද?"
+  },
+  {
+    "id": "OL_LOG_07",
+    "category": "Logic Gates (Grade 10)",
+    "expected_in_syllabus": true,
+    "question": "NAND සහ NOR ද්වාර සර්වසම ද්වාර (Universal Gates) ලෙස හඳුන්වන්නේ ඇයි?"
+  },
+  {
+    "id": "OL_LOG_08",
+    "category": "Logic Gates (Grade 10)",
+    "expected_in_syllabus": true,
+    "question": "XOR (Exclusive OR) ද්වාරයේ ප්‍රතිදානය 1 වන්නේ කුමන ආදාන අවස්ථාවලදීද?"
+  },
+  {
+    "id": "OL_LOG_09",
+    "category": "Logic Gates (Grade 10)",
+    "expected_in_syllabus": true,
+    "question": "NOT ද්වාරය (Inverter) සහ AND ද්වාරයේ ක්‍රියාකාරිත්වය සත්‍යතා වගුවක් (Truth Table) මඟින් පැහැදිලි කරන්න."
+  },
+  {
+    "id": "OL_HW_10",
+    "category": "Computer Hardware (Grade 10)",
+    "expected_in_syllabus": true,
+    "question": "RAM (Random Access Memory) සහ ROM (Read Only Memory) අතර ප්‍රධාන වෙනස්කම් මොනවාද?"
+  },
+  {
+    "id": "OL_HW_11",
+    "category": "Computer Hardware (Grade 10)",
+    "expected_in_syllabus": true,
+    "question": "CPU හි ALU (Arithmetic and Logic Unit) සහ CU (Control Unit) කොටස්වල කාර්යයන් මොනවාද?"
+  },
+  {
+    "id": "OL_HW_12",
+    "category": "Computer Hardware (Grade 10)",
+    "expected_in_syllabus": true,
+    "question": "ආදාන උපකරණ (Input Devices) සහ ප්‍රතිදාන උපකරණ (Output Devices) සඳහා උදාහරණ තුන බැගින් දෙන්න."
+  },
+  {
+    "id": "OL_NET_13",
+    "category": "Networking (Grade 10/11)",
+    "expected_in_syllabus": true,
+    "question": "පරිගණක ජාලයක භාවිතා වන ස්විචය (Switch) සහ රවුටරය (Router) අතර ප්‍රධාන වෙනස්කම් මොනවාද?"
+  },
+  {
+    "id": "OL_NET_14",
+    "category": "Networking (Grade 10/11)",
+    "expected_in_syllabus": true,
+    "question": "LAN, MAN සහ WAN පරිගණක ජාල වර්ග තුන අතර වෙනස පැහැදිලි කරන්න."
+  },
+  {
+    "id": "OL_NET_15",
+    "category": "Networking (Grade 10/11)",
+    "expected_in_syllabus": true,
+    "question": "Star Topology සහ Bus Topology අතර වෙනස හා Star Topology හි ඇති වාසියක් සඳහන් කරන්න."
+  },
+  {
+    "id": "OL_DB_16",
+    "category": "Database (Grade 11)",
+    "expected_in_syllabus": true,
+    "question": "ප්‍රාථමික යතුර (Primary Key) සහ ආගන්තුක යතුර (Foreign Key) අතර වෙනස උදාහරණයක් සහිතව පැහැදිලි කරන්න."
+  },
+  {
+    "id": "OL_DB_17",
+    "category": "Database (Grade 11)",
+    "expected_in_syllabus": true,
+    "question": "සම්බන්ධතා දත්ත සමුදායක (Relational Database) වගුවක පේළියක් (Row / Record) සහ තීරුවක් (Column / Field) යනු කුමක්ද?"
+  },
+  {
+    "id": "OL_DB_18",
+    "category": "Database (Grade 11)",
+    "expected_in_syllabus": true,
+    "question": "දත්ත සමුදායක සම්බන්ධතා වර්ග (One-to-One, One-to-Many, Many-to-Many) කෙටියෙන් පැහැදිලි කරන්න."
+  },
+  {
+    "id": "OL_PRG_19",
+    "category": "Programming (Grade 11)",
+    "expected_in_syllabus": true,
+    "question": "ව්‍යුහාත්මක ක්‍රමලේඛනයේ (Structured Programming) මූලික ව්‍යුහ තුන කුමක්ද?"
+  },
+  {
+    "id": "OL_PRG_20",
+    "category": "Programming (Grade 11)",
+    "expected_in_syllabus": true,
+    "question": "ඇල්ගොරිතමයක් (Algorithm), ගැලුම් සටහනක් (Flowchart) සහ ව්‍යාජ කේතයක් (Pseudocode) අතර ඇති සම්බන්ධය කුමක්ද?"
+  },
+  {
+    "id": "OL_PRG_21",
+    "category": "Programming (Grade 11)",
+    "expected_in_syllabus": true,
+    "question": "ප්‍රමිති ගැලුම් සටහන් සංකේතවල (Start/Stop, Input/Output, Process, Decision) හැඩය සහ භාවිතය සඳහන් කරන්න."
+  },
+  {
+    "id": "OL_WEB_22",
+    "category": "Web & Multimedia (Grade 11)",
+    "expected_in_syllabus": true,
+    "question": "HTML හි ලැයිස්තු (Ordered List `<ol>` සහ Unordered List `<ul>`) අතර වෙනස පැහැදිලි කරන්න."
+  },
+  {
+    "id": "OL_WEB_23",
+    "category": "Web & Multimedia (Grade 11)",
+    "expected_in_syllabus": true,
+    "question": "HTML වගුවක් (Table) නිර්මාණය කිරීමේදී භාවිතා වන `<table>`, `<tr>`, `<th>` සහ `<td>` ටැග්වල කාර්යයන් මොනවාද?"
+  },
+  {
+    "id": "OL_ETH_24",
+    "category": "ICT & Society / Ethics (Grade 10/11)",
+    "expected_in_syllabus": true,
+    "question": "පරිගණක ආරක්ෂාවේදී (Computer Security) Malware වර්ග (Virus, Worm, Trojan Horse) අතර ප්‍රධාන වෙනස කුමක්ද?"
+  },
+  {
+    "id": "OOS_QC_25",
+    "category": "Out-of-Syllabus Guardrail",
+    "expected_in_syllabus": false,
+    "question": "Quantum Computing වල භාවිතා වන Qubit එකක් යනු කුමක්ද?"
+  },
+  {
+    "id": "OOS_BC_26",
+    "category": "Out-of-Syllabus Guardrail",
+    "expected_in_syllabus": false,
+    "question": "Blockchain Proof-of-Stake consensus algorithm එක smart contracts සමඟ ක්‍රියා කරන්නේ කෙසේද?"
+  },
+  {
+    "id": "OOS_K8S_27",
+    "category": "Out-of-Syllabus Guardrail",
+    "expected_in_syllabus": false,
+    "question": "Kubernetes cluster එකක Pods, ReplicaSets සහ Ingress controllers ක්‍රියා කරන්නේ කෙසේද?"
+  },
+  {
+    "id": "OOS_TF_28",
+    "category": "Out-of-Syllabus Guardrail",
+    "expected_in_syllabus": false,
+    "question": "Transformer neural networks වල Multi-Head Self-Attention mechanism එක ක්‍රියා කරන්නේ කෙසේද?"
+  },
+  {
+    "id": "OOS_ASM_29",
+    "category": "Out-of-Syllabus Guardrail",
+    "expected_in_syllabus": false,
+    "question": "x86-64 Assembly language හි SIMD AVX-512 registers භාවිතා කරන්නේ කුමන අවස්ථාවලදීද?"
+  },
+  {
+    "id": "OOS_FIN_30",
+    "category": "Out-of-Syllabus Guardrail",
+    "expected_in_syllabus": false,
+    "question": "Algorithmic high-frequency options trading වල Black-Scholes Greeks (Delta, Gamma, Vega) ගණනය කරන්නේ කෙසේද?"
+  }
+]
