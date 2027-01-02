@@ -3,8 +3,8 @@ import uuid
 import streamlit as st
 from flowise import Flowise, PredictionData
 
-BASE_URL = "http://localhost:3000"
-FLOW_ID = "db6db3f5-d7e0-4aa6-ae61-1d034723485c"
+BASE_URL = st.secrets.get("FLOWISE_BASE_URL", "http://localhost:3000")
+FLOW_ID = st.secrets.get("FLOWISE_FLOW_ID", "db6db3f5-d7e0-4aa6-ae61-1d034723485c")
 
 SAMPLE_PROMPTS = [
     "ප්‍රාථමික යතුර (Primary Key) සහ ආගන්තුක යතුර (Foreign Key) අතර වෙනස උදාහරණයක් සහිතව පැහැදිලි කරන්න.",
